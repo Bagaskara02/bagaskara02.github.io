@@ -1,21 +1,34 @@
-
-const footer = () => {
+const Footer = () => {
   return (
-    <div className="mt-32 py-4 relative flex items-center">
-      <h1>Portofolio</h1>
-      <div className="absolute left-1/2 transform -translate-x-1/2 flex gap-3">
-        <a href="https://github.com/Bagaskara02">
-          <i className="ri-github-fill ri-2x"></i>
+    <div className="py-10 pb-28 md:pb-10 bg-[#0B1120] relative flex justify-center mt-[-2px]">
+      <div className="flex flex-wrap justify-center gap-4 md:gap-6 items-center px-4 max-w-[300px] md:max-w-none">
+        <a 
+          href="https://www.linkedin.com/in/muhammad-bagaskara-daffa-aryanto-989630326/" 
+          target="_blank" 
+          rel="noopener noreferrer"
+          className="px-6 py-2.5 border border-gray-600 rounded-full text-white text-sm font-medium hover:bg-gray-800 transition-colors"
+        >
+          LinkedIn
         </a>
-        <a href="https://www.instagram.com/bagaskara_dff/">
-          <i className="ri-instagram-fill ri-2x"></i>
+        <a 
+          href="https://www.instagram.com/bagaskara_dff/" 
+          target="_blank" 
+          rel="noopener noreferrer"
+          className="px-6 py-2.5 border border-gray-600 rounded-full text-white text-sm font-medium hover:bg-gray-800 transition-colors"
+        >
+          Instagram
         </a>
-        <a href="https://www.linkedin.com/in/muhammad-bagaskara-daffa-aryanto-989630326/">
-          <i className="ri-linkedin-box-fill ri-2x"></i>
+        <a 
+          href="https://github.com/Bagaskara02" 
+          target="_blank" 
+          rel="noopener noreferrer"
+          className="px-6 py-2.5 border border-gray-600 rounded-full text-white text-sm font-medium hover:bg-gray-800 transition-colors"
+        >
+          Github
         </a>
       </div>
     </div>
   )
 }
 
-export default footer
+export default Footer;
